@@ -1,0 +1,9 @@
+#ignoring files
+new-file.txt
+
+#ignoring folders
+bin/
+
+#ignoring any file ending with .tmp
+*.tmp
+
