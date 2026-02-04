@@ -1,1 +1,3 @@
 just editing file to check .gitignore
+
+adding new lines .
