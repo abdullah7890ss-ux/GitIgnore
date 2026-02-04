@@ -1,5 +1,5 @@
 #ignoring files
-new-file.txt
+#new-file.txt
 
 #ignoring folders
 bin/
